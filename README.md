@@ -1,22 +1,21 @@
-# Realtime Notifications — Next.js + Pusher
+# Realtime Notifications
 
-Real-time notification system with read/unread state, notification bell, and SSE fallback.
+Next.js realtime notifications with Pusher WebSocket, unread badge, and mark-as-read.
 
-## Stack
-- Next.js 14 (App Router)
-- Pusher Channels (WebSocket)
-- Prisma + PostgreSQL (persistence)
-- Server-Sent Events (SSE) fallback
+## Getting started
 
-## Features
-- Bell icon with unread count badge
-- Mark as read (individual + bulk)
-- Notification types: info, warning, error, success
-- Deep links to relevant resources
-- 30-day retention with cleanup job
-
-## Setup
 ```bash
 npm install
-PUSHER_APP_ID=xxx PUSHER_KEY=xxx PUSHER_SECRET=xxx npm run dev
+npm run dev
+```
+
+## Environment variables
+
+```
+PUSHER_APP_ID=
+PUSHER_KEY=
+PUSHER_SECRET=
+PUSHER_CLUSTER=
+NEXT_PUBLIC_PUSHER_KEY=
+NEXT_PUBLIC_PUSHER_CLUSTER=
 ```
